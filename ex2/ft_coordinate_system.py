@@ -12,7 +12,8 @@ if __name__ == "__main__":
         (x1, y1, z1) = spawn
         print("Position created: (10, 20, 5)")
         result = math.sqrt((10-x1)**2 + (20-y1)**2 + (5-z1)**2)
-        print(f"Distance between (0, 0, 0) and (10, 20, 5):{round(result, 2)}")
+        print(f"Distance between (0, 0, 0) and (10, 20, 5): "
+              f"{round(result, 2)}")
         print()
         res = []
         for x in sys.argv[1].replace(',', ' ').split():
@@ -32,5 +33,5 @@ if __name__ == "__main__":
         print(f"Parsing coordinates: '{sys.argv[1]}'")
         print(f"parsed positions: ({x2}, {y2}, {z2})")
         result2 = math.sqrt((x2-x1)**2 + (y2-y1)**2 + (z2-z1)**2)
-        print(f"Distance between ({x1}, {y1}, {z1}) and ({x2}, {y2}, {z2}):"
+        print(f"Distance between ({x1}, {y1}, {z1}) and ({x2}, {y2}, {z2}): "
               f" {round(result2, 2)}")
